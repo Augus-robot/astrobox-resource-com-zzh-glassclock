@@ -1,0 +1,36 @@
+{
+  "item": {
+    "id": "com.zzh.glassclock",
+    "restype": "quick_app",
+    "name": "流沙记事本",
+    "description": "更好看的计时器与倒计时",
+    "preview": [
+      "media/preview_about.png",
+      "media/preview_edit.png",
+      "media/preview_list.png",
+      "media/preview_notes.png"
+    ],
+    "icon": "media/上架图标_1x1_1024.png",
+    "cover": "media/上架封面_3x2_1200x800.png",
+    "author": [
+      {
+        "name": "Augus240609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/n67_com.zzh.glassclock.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/n67_com.zzh.glassclock.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}

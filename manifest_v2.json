@@ -3,7 +3,7 @@
     "id": "com.zzh.glassnotes",
     "restype": "quick_app",
     "name": "流沙记事本",
-    "description": "更好看的计时器与倒计时",
+    "description": "更好看的记事本，拥有26键拼音输入\n随手记，随手存\nad：广州理工实验学校",
     "preview": [
       "media/preview_about.png",
       "media/preview_edit.png",
@@ -32,7 +32,5 @@
       "versionCode": 4
     }
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
-  }
+  "ext": {}
 }

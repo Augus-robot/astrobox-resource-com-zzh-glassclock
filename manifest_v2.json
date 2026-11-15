@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "com.zzh.glassclock",
+    "id": "com.zzh.glassnotes",
     "restype": "quick_app",
     "name": "流沙记事本",
     "description": "更好看的计时器与倒计时",
@@ -22,15 +22,17 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/n67_com.zzh.glassclock.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.3.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.3.0.rpk",
+      "versionCode": 4
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/n67_com.zzh.glassclock.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.3.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.3.0.rpk",
+      "versionCode": 4
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }

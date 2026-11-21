@@ -5,13 +5,14 @@
     "name": "流沙记事本",
     "description": "流沙记事本是专为小米手环9 Pro打造的轻量记事快应用。不用掏出手机，抬手就能快速记录灵感、待办事项、购物清单、临时备忘，随手记、随手存。\n \n适配手环小屏，布局简洁清爽，自带简易键盘输入，操作简单流畅，支持查看、编辑已保存笔记。不管是出门买菜记清单、开会速记要点，还是临时记下一闪而过的想法，都很方便。\n \n应用轻量化，占用资源少，适合手环日常使用。在手腕上搭建一个随身小备忘录，告别错过重要小事，让记录变得轻松便捷。",
     "preview": [
+      "media/上架封面_3x2_1536x1024.png",
       "media/preview_about.png",
       "media/preview_edit.png",
       "media/preview_list.png",
-      "media/preview_notes.png"
+      "media/preview_settings_all.png"
     ],
     "icon": "media/上架图标_1x1_1024.png",
-    "cover": "media/上架封面_3x2_1200x800.png",
+    "cover": "media/上架封面_3x2_1536x1024.png",
     "author": [
       {
         "name": "Augus240609",
@@ -22,14 +23,26 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.3.0",
-      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.3.0.rpk",
-      "versionCode": 4
+      "version": "1.7.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.7.0.rpk",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.7.0（versionCode 13）\n编辑体验：空文本占位「写点什么…」、实时字数、蓝色「已保存」提示、保存失败提示、文本区垂直滚动。\n新增 900ms 防抖自动保存：连续打字只写一次盘；自动保存新建笔记后继续编辑不会重复新建。\n页面收起时 onHide 兜底写盘；没有改动时返回不写盘；保存失败留在编辑页，不静默丢内容。\n保存时保留 pinned / id 等原有字段，修复编辑置顶记事会丢置顶的问题。\n空新笔记不落盘；已有笔记清空则自动删除。\nstore.js 增加内存快照 + 串行写队列，避免自动保存、手动保存、置顶、删除互相覆盖。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.3.0",
-      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.3.0.rpk",
-      "versionCode": 4
+      "version": "1.7.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.7.0.rpk",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "1.7.0",
+          "content": "1.7.0（versionCode 13）\n编辑体验：空文本占位「写点什么…」、实时字数、蓝色「已保存」提示、保存失败提示、文本区垂直滚动。\n新增 900ms 防抖自动保存：连续打字只写一次盘；自动保存新建笔记后继续编辑不会重复新建。\n页面收起时 onHide 兜底写盘；没有改动时返回不写盘；保存失败留在编辑页，不静默丢内容。\n保存时保留 pinned / id 等原有字段，修复编辑置顶记事会丢置顶的问题。\n空新笔记不落盘；已有笔记清空则自动删除。\nstore.js 增加内存快照 + 串行写队列，避免自动保存、手动保存、置顶、删除互相覆盖。"
+        }
+      ]
     }
   },
   "ext": {}

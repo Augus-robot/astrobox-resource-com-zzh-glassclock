@@ -23,9 +23,9 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.7.0",
-      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.7.0.rpk",
-      "versionCode": 13,
+      "version": "1.19.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.19.0.rpk",
+      "versionCode": 34,
       "updatelogs": [
         {
           "version": "1.7.0",
@@ -34,9 +34,9 @@
       ]
     },
     "xmb9p": {
-      "version": "1.7.0",
-      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.7.0.rpk",
-      "versionCode": 13,
+      "version": "1.19.0",
+      "file_name": "downloads/n67_com.zzh.glassnotes.release.1.19.0.rpk",
+      "versionCode": 34,
       "updatelogs": [
         {
           "version": "1.7.0",
@@ -45,5 +45,13 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "nsfw": {
+      "reason": "吓你的🤣"
+    },
+    "forceUpdate": {
+      "version": "1.19.0",
+      "strategy": "silent"
+    }
+  }
 }
